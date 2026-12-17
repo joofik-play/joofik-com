@@ -2,6 +2,10 @@
 
 > Independent open-source gaming tools and side projects by Joofik (`joofik.play`). No ads, no tracking, no `.exe` binaries.
 
+## Brand Scope
+
+Joofik is an independent multi-discipline digital lab focused on practical tools, personal growth, and creative projects: open-source PC gaming utilities (`joofik.play`), animated digital stories, and AI/automation workflows.
+
 ## Active Project: No-Overlay Launcher for Destiny 2 (`joofik.play`)
 
 - **What it does:** Lightweight open-source `.bat` launcher for Windows that temporarily moves 8 background Steam overlay files (`GameOverlayRenderer*.dll`, `gameoverlayui*.exe`, `SteamOverlayVulkanLayer*`) into a temporary `overlay_backup` folder before launching Steam with `-noverifyfiles` and Destiny 2, then automatically restores them after Destiny 2 exits without restarting Steam. Includes an optional NVIDIA Smooth Motion (`MaxPreRenderedFrames` / `LowLatency`) profile fix for RTX 40 / 50 GPUs.
