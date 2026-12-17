@@ -1,0 +1,33 @@
+# Joofik
+
+> Independent open-source gaming tools and side projects by Joofik (`joofik.play`). No ads, no tracking, no `.exe` binaries.
+
+## Active Project: No-Overlay Launcher for Destiny 2 (`joofik.play`)
+
+- **What it does:** Lightweight open-source `.bat` launcher for Windows that temporarily moves 8 background Steam overlay files (`GameOverlayRenderer*.dll`, `gameoverlayui*.exe`, `SteamOverlayVulkanLayer*`) into a temporary `overlay_backup` folder before launching Steam with `-noverifyfiles` and Destiny 2, then automatically restores them after Destiny 2 exits without restarting Steam. Includes an optional NVIDIA Smooth Motion (`MaxPreRenderedFrames` / `LowLatency`) profile fix for RTX 40 / 50 GPUs.
+- **License:** MIT (plain readable Windows Batch + PowerShell/WPF inside one `.bat` file; no compiled `.exe` binaries).
+- **Game files & anti-cheat:** Never modifies Destiny 2 game files, `BEService`, memory, or DLL injection.
+- **Rollback:** Restores overlay files automatically on game exit, or manually via the `Restore overlay` button / normal Steam launch.
+
+## Official Links
+
+- **Homepage (EN):** https://joofik.com/
+- **Homepage (RU):** https://joofik.com/ru/
+- **Latest Download (GitHub Releases):** https://github.com/joofik-play/destiny2-no-overlay/releases/latest
+- **Source Code (GitHub):** https://github.com/joofik-play/destiny2-no-overlay
+- **GitHub Profile:** https://github.com/joofik-play
+- **Steam Guide (EN):** https://steamcommunity.com/sharedfiles/filedetails/?id=3857659569
+- **Community & Support (Discord):** https://discord.gg/UC67JCtq7r
+
+## Frequently Asked Questions
+
+- **Does it modify Destiny 2 files or anti-cheat?**
+  No. It only moves 8 Steam overlay files into a temporary backup folder inside your Steam directory and moves them back when Destiny 2 closes.
+- **Why is it a `.bat` file instead of an `.exe`?**
+  Anyone can open the script in Notepad or inspect every line on GitHub before running it. There are no compiled binaries inside.
+- **How do I restore Steam overlay if my PC restarts mid-game?**
+  Open the launcher and click `Restore overlay`, or start Steam normally once so Steam verifies its files.
+
+## Notice
+
+Independent open-source project provided as is under the MIT License. Not affiliated with Bungie, Valve, or BattlEye. All trademarks belong to their respective owners.

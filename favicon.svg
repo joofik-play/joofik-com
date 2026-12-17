@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Joofik">
+  <path d="M 32 104 C 32 46, 72 14, 120 14 C 168 14, 208 46, 208 104 L 208 196 C 208 218, 192 230, 170 230 L 70 230 C 48 230, 32 218, 32 196 Z" fill="#19201D"/>
+  <path d="M 118 36 C 156 38, 184 68, 184 112 L 184 176 C 184 198, 170 210, 148 210 L 92 210 C 70 210, 56 198, 56 176 L 56 142 C 56 116, 74 104, 92 92 C 110 79, 118 60, 118 36 Z" fill="#137346" stroke="#F7F5F0" stroke-width="11" stroke-linejoin="round"/>
+  <circle cx="94" cy="140" r="10.5" fill="#F7F5F0"/>
+  <circle cx="148" cy="140" r="10.5" fill="#F7F5F0"/>
+  <path d="M 131 157 L 131 170 C 131 179, 126 184, 120 184 C 115 184, 111 179, 111 172" fill="none" stroke="#F7F5F0" stroke-width="8.5" stroke-linecap="round"/>
+</svg>
